@@ -1,7 +1,7 @@
 # Hi there 👋 I am Dan Anh
 
-* I'm a third-year Information Systems student interested in backend development, data analytics, and data-driven applications.
-* I enjoy building software systems, working with data, and exploring technologies related to scalable data processing.
+* I'm a final-year Information Systems student, with a strong interest in software development and backend systems
+* I enjoy building software, solving technical problems, and continuously improving my engineering skills through practical projects.
 
 ---
 
