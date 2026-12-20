@@ -1,15 +1,8 @@
 # Hi there 👋 I am Dan Anh
 
-* I'm a final-year Information Systems student, with a strong interest in software development and backend systems
-* I enjoy building software, solving technical problems, and continuously improving my engineering skills through practical projects.
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=danwanh&theme=default&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danwanh&theme=default&show_icons=true&hide_border=true&layout=compact" alt="Top Languages" />
+</p>
 
----
 
-## Most Used Languages
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=danwanh&layout=compact&theme=tokyonight)
-
----
-
-## Contact Me
-
-Email: [dananh890@gmail.com](mailto:dananh890@gmail.com)
